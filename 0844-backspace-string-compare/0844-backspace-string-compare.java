@@ -21,9 +21,6 @@ class Solution {
                     sb1.append(t1);
             }
         }
-        if(sb.toString().equals(sb1.toString())){
-            return true;
-        }
-    return false;
+        return sb.toString().equals(sb1.toString());
     }
 }
