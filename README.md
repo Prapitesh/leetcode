@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/Prapitesh/leetcode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0090-subsets-ii](https://github.com/Prapitesh/leetcode/tree/master/0090-subsets-ii) |
+| [0169-majority-element](https://github.com/Prapitesh/leetcode/tree/master/0169-majority-element) |
 | [0643-maximum-average-subarray-i](https://github.com/Prapitesh/leetcode/tree/master/0643-maximum-average-subarray-i) |
 | [0704-binary-search](https://github.com/Prapitesh/leetcode/tree/master/0704-binary-search) |
 | [0746-min-cost-climbing-stairs](https://github.com/Prapitesh/leetcode/tree/master/0746-min-cost-climbing-stairs) |
@@ -19,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/Prapitesh/leetcode/tree/master/0169-majority-element) |
 | [0205-isomorphic-strings](https://github.com/Prapitesh/leetcode/tree/master/0205-isomorphic-strings) |
 | [1189-maximum-number-of-balloons](https://github.com/Prapitesh/leetcode/tree/master/1189-maximum-number-of-balloons) |
 ## String
@@ -31,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/Prapitesh/leetcode/tree/master/0169-majority-element) |
 | [1189-maximum-number-of-balloons](https://github.com/Prapitesh/leetcode/tree/master/1189-maximum-number-of-balloons) |
 ## Two Pointers
 |  |
@@ -79,4 +82,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/Prapitesh/leetcode/tree/master/0509-fibonacci-number) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Prapitesh/leetcode/tree/master/0169-majority-element) |
+## Sorting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Prapitesh/leetcode/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Prapitesh/leetcode/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
