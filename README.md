@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0055-jump-game](https://github.com/Prapitesh/leetcode/tree/master/0055-jump-game) |
 | [0090-subsets-ii](https://github.com/Prapitesh/leetcode/tree/master/0090-subsets-ii) |
 | [0169-majority-element](https://github.com/Prapitesh/leetcode/tree/master/0169-majority-element) |
+| [0599-minimum-index-sum-of-two-lists](https://github.com/Prapitesh/leetcode/tree/master/0599-minimum-index-sum-of-two-lists) |
 | [0643-maximum-average-subarray-i](https://github.com/Prapitesh/leetcode/tree/master/0643-maximum-average-subarray-i) |
 | [0704-binary-search](https://github.com/Prapitesh/leetcode/tree/master/0704-binary-search) |
 | [0739-daily-temperatures](https://github.com/Prapitesh/leetcode/tree/master/0739-daily-temperatures) |
@@ -25,12 +26,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/Prapitesh/leetcode/tree/master/0169-majority-element) |
 | [0205-isomorphic-strings](https://github.com/Prapitesh/leetcode/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/Prapitesh/leetcode/tree/master/0242-valid-anagram) |
+| [0599-minimum-index-sum-of-two-lists](https://github.com/Prapitesh/leetcode/tree/master/0599-minimum-index-sum-of-two-lists) |
 | [1189-maximum-number-of-balloons](https://github.com/Prapitesh/leetcode/tree/master/1189-maximum-number-of-balloons) |
 ## String
 |  |
 | ------- |
 | [0205-isomorphic-strings](https://github.com/Prapitesh/leetcode/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/Prapitesh/leetcode/tree/master/0242-valid-anagram) |
+| [0599-minimum-index-sum-of-two-lists](https://github.com/Prapitesh/leetcode/tree/master/0599-minimum-index-sum-of-two-lists) |
 | [0844-backspace-string-compare](https://github.com/Prapitesh/leetcode/tree/master/0844-backspace-string-compare) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Prapitesh/leetcode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1189-maximum-number-of-balloons](https://github.com/Prapitesh/leetcode/tree/master/1189-maximum-number-of-balloons) |
