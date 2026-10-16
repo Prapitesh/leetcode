@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0055-jump-game](https://github.com/Prapitesh/leetcode/tree/master/0055-jump-game) |
 | [0090-subsets-ii](https://github.com/Prapitesh/leetcode/tree/master/0090-subsets-ii) |
 | [0169-majority-element](https://github.com/Prapitesh/leetcode/tree/master/0169-majority-element) |
+| [0322-coin-change](https://github.com/Prapitesh/leetcode/tree/master/0322-coin-change) |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/Prapitesh/leetcode/tree/master/0599-minimum-index-sum-of-two-lists) |
 | [0643-maximum-average-subarray-i](https://github.com/Prapitesh/leetcode/tree/master/0643-maximum-average-subarray-i) |
 | [0704-binary-search](https://github.com/Prapitesh/leetcode/tree/master/0704-binary-search) |
@@ -86,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0055-jump-game](https://github.com/Prapitesh/leetcode/tree/master/0055-jump-game) |
 | [0070-climbing-stairs](https://github.com/Prapitesh/leetcode/tree/master/0070-climbing-stairs) |
+| [0322-coin-change](https://github.com/Prapitesh/leetcode/tree/master/0322-coin-change) |
 | [0509-fibonacci-number](https://github.com/Prapitesh/leetcode/tree/master/0509-fibonacci-number) |
 | [0746-min-cost-climbing-stairs](https://github.com/Prapitesh/leetcode/tree/master/0746-min-cost-climbing-stairs) |
 | [1143-longest-common-subsequence](https://github.com/Prapitesh/leetcode/tree/master/1143-longest-common-subsequence) |
@@ -126,5 +128,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 |  |
 | ------- |
+| [0322-coin-change](https://github.com/Prapitesh/leetcode/tree/master/0322-coin-change) |
 | [0994-rotting-oranges](https://github.com/Prapitesh/leetcode/tree/master/0994-rotting-oranges) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/Prapitesh/leetcode/tree/master/0322-coin-change) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/Prapitesh/leetcode/tree/master/0322-coin-change) |
 <!---LeetCode Topics End-->
