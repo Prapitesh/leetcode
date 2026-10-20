@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1380-lucky-numbers-in-a-matrix](https://github.com/Prapitesh/leetcode/tree/master/1380-lucky-numbers-in-a-matrix) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/Prapitesh/leetcode/tree/master/1394-find-lucky-integer-in-an-array) |
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/Prapitesh/leetcode/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
+| [3745-maximize-expression-of-three-elements](https://github.com/Prapitesh/leetcode/tree/master/3745-maximize-expression-of-three-elements) |
 ## Sliding Window
 |  |
 | ------- |
@@ -124,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/Prapitesh/leetcode/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/Prapitesh/leetcode/tree/master/0242-valid-anagram) |
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/Prapitesh/leetcode/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
+| [3745-maximize-expression-of-three-elements](https://github.com/Prapitesh/leetcode/tree/master/3745-maximize-expression-of-three-elements) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
@@ -136,6 +138,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0055-jump-game](https://github.com/Prapitesh/leetcode/tree/master/0055-jump-game) |
+| [3745-maximize-expression-of-three-elements](https://github.com/Prapitesh/leetcode/tree/master/3745-maximize-expression-of-three-elements) |
 ## Longest Common Subsequence
 |  |
 | ------- |
@@ -153,4 +156,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/Prapitesh/leetcode/tree/master/0322-coin-change) |
+## Enumeration
+|  |
+| ------- |
+| [3745-maximize-expression-of-three-elements](https://github.com/Prapitesh/leetcode/tree/master/3745-maximize-expression-of-three-elements) |
 <!---LeetCode Topics End-->
