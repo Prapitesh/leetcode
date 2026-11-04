@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0125-valid-palindrome](https://github.com/Prapitesh/leetcode/tree/master/0125-valid-palindrome) |
 | [0205-isomorphic-strings](https://github.com/Prapitesh/leetcode/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/Prapitesh/leetcode/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/Prapitesh/leetcode/tree/master/0344-reverse-string) |
@@ -78,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/Prapitesh/leetcode/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
+| [0125-valid-palindrome](https://github.com/Prapitesh/leetcode/tree/master/0125-valid-palindrome) |
 | [0283-move-zeroes](https://github.com/Prapitesh/leetcode/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/Prapitesh/leetcode/tree/master/0344-reverse-string) |
 | [0524-longest-word-in-dictionary-through-deleting](https://github.com/Prapitesh/leetcode/tree/master/0524-longest-word-in-dictionary-through-deleting) |
