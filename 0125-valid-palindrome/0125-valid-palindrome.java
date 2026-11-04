@@ -10,7 +10,7 @@ class Solution {
             while(i<j&&!Character.isLetterOrDigit(s.charAt(j))){
                 j--;
             }
-            while(Character.toLowerCase(s.charAt(i))!=Character.toLowerCase(s.charAt(j))){
+            if(Character.toLowerCase(s.charAt(i))!=Character.toLowerCase(s.charAt(j))){
                 return false;
             }
             i++;
