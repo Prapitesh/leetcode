@@ -75,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/Prapitesh/leetcode/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/Prapitesh/leetcode/tree/master/0344-reverse-string) |
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/Prapitesh/leetcode/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
+| [0405-convert-a-number-to-hexadecimal](https://github.com/Prapitesh/leetcode/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0524-longest-word-in-dictionary-through-deleting](https://github.com/Prapitesh/leetcode/tree/master/0524-longest-word-in-dictionary-through-deleting) |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/Prapitesh/leetcode/tree/master/0599-minimum-index-sum-of-two-lists) |
 | [0647-palindromic-substrings](https://github.com/Prapitesh/leetcode/tree/master/0647-palindromic-substrings) |
@@ -132,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0090-subsets-ii](https://github.com/Prapitesh/leetcode/tree/master/0090-subsets-ii) |
 | [0137-single-number-ii](https://github.com/Prapitesh/leetcode/tree/master/0137-single-number-ii) |
 | [0268-missing-number](https://github.com/Prapitesh/leetcode/tree/master/0268-missing-number) |
+| [0405-convert-a-number-to-hexadecimal](https://github.com/Prapitesh/leetcode/tree/master/0405-convert-a-number-to-hexadecimal) |
 ## Binary Search
 |  |
 | ------- |
@@ -145,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0070-climbing-stairs](https://github.com/Prapitesh/leetcode/tree/master/0070-climbing-stairs) |
 | [0268-missing-number](https://github.com/Prapitesh/leetcode/tree/master/0268-missing-number) |
+| [0405-convert-a-number-to-hexadecimal](https://github.com/Prapitesh/leetcode/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0509-fibonacci-number](https://github.com/Prapitesh/leetcode/tree/master/0509-fibonacci-number) |
 ## Dynamic Programming
 |  |
