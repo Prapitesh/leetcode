@@ -14,7 +14,7 @@
  * }
  */
 class Solution {
-    TreeNode p;
+    private TreeNode p;
     public TreeNode increasingBST(TreeNode root) {
         TreeNode d=new TreeNode(0);
         p=d;
