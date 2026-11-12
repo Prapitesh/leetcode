@@ -1,12 +1,12 @@
 class Solution {
     public int subarraySum(int[] nums, int k) {
-        int a=0;
-        int c=0;
-        int s=0;
         HashMap<Integer,Integer> h=new HashMap<>();
         h.put(0,1);
-        for(int n:nums){
-            s+=n;
+        int n=nums.length;
+        int s=0;
+        int a=0;
+        for(int i=0;i<n;i++){
+            s+=nums[i];
             int t=s-k;
             if(h.containsKey(t)){
                 a+=h.get(t);
