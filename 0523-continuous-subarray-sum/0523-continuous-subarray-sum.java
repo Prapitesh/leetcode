@@ -12,7 +12,9 @@ class Solution {
                     return true;
                 }
             }
-        h.put(d,i);
+            else{
+                    h.put(d,i);
+                }
         }
     return false;
     }
