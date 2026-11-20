@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1380-lucky-numbers-in-a-matrix](https://github.com/Prapitesh/leetcode/tree/master/1380-lucky-numbers-in-a-matrix) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/Prapitesh/leetcode/tree/master/1394-find-lucky-integer-in-an-array) |
 | [1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit](https://github.com/Prapitesh/leetcode/tree/master/1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit) |
+| [1480-running-sum-of-1d-array](https://github.com/Prapitesh/leetcode/tree/master/1480-running-sum-of-1d-array) |
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/Prapitesh/leetcode/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
 | [1856-maximum-subarray-min-product](https://github.com/Prapitesh/leetcode/tree/master/1856-maximum-subarray-min-product) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/Prapitesh/leetcode/tree/master/2410-maximum-matching-of-players-with-trainers) |
@@ -266,6 +267,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0238-product-of-array-except-self](https://github.com/Prapitesh/leetcode/tree/master/0238-product-of-array-except-self) |
 | [0560-subarray-sum-equals-k](https://github.com/Prapitesh/leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [0724-find-pivot-index](https://github.com/Prapitesh/leetcode/tree/master/0724-find-pivot-index) |
+| [1480-running-sum-of-1d-array](https://github.com/Prapitesh/leetcode/tree/master/1480-running-sum-of-1d-array) |
 | [1856-maximum-subarray-min-product](https://github.com/Prapitesh/leetcode/tree/master/1856-maximum-subarray-min-product) |
 ## Cartesian Tree
 |  |
