@@ -7,8 +7,6 @@ class Solution {
                     dp[i][j]=1;
                 }
                 else{
-                dp[i][0]=1;
-                dp[0][j]=1;
                 dp[i][j]=dp[i-1][j]+dp[i][j-1];
             }
             }
