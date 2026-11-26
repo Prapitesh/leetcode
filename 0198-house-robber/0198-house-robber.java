@@ -1,18 +1,14 @@
 class Solution {
     public int rob(int[] nums) {
-        int n=nums.length;
-        int dp[]=new int[n];
-        if(n==1){
-            return nums[0];
+        int x = 0, y = 0, r = 0;
+        int n = nums.length;
+        for (int i = 0; i < n; i++) {
+            int p = x + nums[i];
+            int q = y;
+            r = Math.max(p, q);
+            x = y;
+            y = r;
         }
-        dp[0]=nums[0];
-        dp[1]=Math.max(nums[0],nums[1]);
-        for(int i=2;i<n;i++){
-            int x=dp[i-2]+nums[i];
-            int y=dp[i-1];
-            int z=Math.max(x,y);
-            dp[i]=z;
-        }
-    return dp[n-1];
+        return r;
     }
 }
