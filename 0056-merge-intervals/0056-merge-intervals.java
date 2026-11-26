@@ -4,7 +4,7 @@ class Solution {
         ArrayList<int[]> a=new ArrayList<>();
         int n=intervals.length;
         a.add(intervals[0]);
-        for(int i=0;i<n;i++){
+        for(int i=1;i<n;i++){
             int l[]=a.get(a.size()-1);
             int[] c=intervals[i];
             if(c[0]<=l[1]){
