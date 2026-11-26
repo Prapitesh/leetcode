@@ -6,7 +6,7 @@ class Solution {
         double m=Integer.MIN_VALUE;
         for(int r=0;r<n;r++){
             s+=nums[r];
-            while(r-l+1>k){
+            if(r-l+1>k){
                 s-=nums[l];
                 l++;
             }
