@@ -11,8 +11,8 @@ class Solution {
             return;
         }
         String t=m2[d.charAt(i)-'0'];
-        for(int j=0;j<t.length();j++){
-        df(d,i+1,m1+t.charAt(j),m2);
+        for(char ch:t.toCharArray()){
+        df(d,i+1,m1+ch,m2);
         }
     }
 }
