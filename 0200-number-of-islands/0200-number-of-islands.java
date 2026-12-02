@@ -18,9 +18,9 @@ class Solution {
             return;
         }
         grid[i][j]='0';
-        df(grid,i+1,j);
-        df(grid,i-1,j);
         df(grid,i,j+1);
         df(grid,i,j-1);
+        df(grid,i+1,j);
+        df(grid,i-1,j);
     }
 }
