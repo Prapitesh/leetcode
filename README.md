@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0300-longest-increasing-subsequence](https://github.com/Prapitesh/leetcode/tree/master/0300-longest-increasing-subsequence) |
 | [0322-coin-change](https://github.com/Prapitesh/leetcode/tree/master/0322-coin-change) |
 | [0377-combination-sum-iv](https://github.com/Prapitesh/leetcode/tree/master/0377-combination-sum-iv) |
+| [0414-third-maximum-number](https://github.com/Prapitesh/leetcode/tree/master/0414-third-maximum-number) |
 | [0416-partition-equal-subset-sum](https://github.com/Prapitesh/leetcode/tree/master/0416-partition-equal-subset-sum) |
 | [0455-assign-cookies](https://github.com/Prapitesh/leetcode/tree/master/0455-assign-cookies) |
 | [0494-target-sum](https://github.com/Prapitesh/leetcode/tree/master/0494-target-sum) |
@@ -297,6 +298,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/Prapitesh/leetcode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Prapitesh/leetcode/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Prapitesh/leetcode/tree/master/0268-missing-number) |
+| [0414-third-maximum-number](https://github.com/Prapitesh/leetcode/tree/master/0414-third-maximum-number) |
 | [0455-assign-cookies](https://github.com/Prapitesh/leetcode/tree/master/0455-assign-cookies) |
 | [0524-longest-word-in-dictionary-through-deleting](https://github.com/Prapitesh/leetcode/tree/master/0524-longest-word-in-dictionary-through-deleting) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/Prapitesh/leetcode/tree/master/0532-k-diff-pairs-in-an-array) |
