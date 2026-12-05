@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0377-combination-sum-iv](https://github.com/Prapitesh/leetcode/tree/master/0377-combination-sum-iv) |
 | [0414-third-maximum-number](https://github.com/Prapitesh/leetcode/tree/master/0414-third-maximum-number) |
 | [0416-partition-equal-subset-sum](https://github.com/Prapitesh/leetcode/tree/master/0416-partition-equal-subset-sum) |
+| [0435-non-overlapping-intervals](https://github.com/Prapitesh/leetcode/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/Prapitesh/leetcode/tree/master/0455-assign-cookies) |
 | [0494-target-sum](https://github.com/Prapitesh/leetcode/tree/master/0494-target-sum) |
 | [0518-coin-change-ii](https://github.com/Prapitesh/leetcode/tree/master/0518-coin-change-ii) |
@@ -270,6 +271,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0322-coin-change](https://github.com/Prapitesh/leetcode/tree/master/0322-coin-change) |
 | [0377-combination-sum-iv](https://github.com/Prapitesh/leetcode/tree/master/0377-combination-sum-iv) |
 | [0416-partition-equal-subset-sum](https://github.com/Prapitesh/leetcode/tree/master/0416-partition-equal-subset-sum) |
+| [0435-non-overlapping-intervals](https://github.com/Prapitesh/leetcode/tree/master/0435-non-overlapping-intervals) |
 | [0494-target-sum](https://github.com/Prapitesh/leetcode/tree/master/0494-target-sum) |
 | [0509-fibonacci-number](https://github.com/Prapitesh/leetcode/tree/master/0509-fibonacci-number) |
 | [0518-coin-change-ii](https://github.com/Prapitesh/leetcode/tree/master/0518-coin-change-ii) |
@@ -301,6 +303,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/Prapitesh/leetcode/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Prapitesh/leetcode/tree/master/0268-missing-number) |
 | [0414-third-maximum-number](https://github.com/Prapitesh/leetcode/tree/master/0414-third-maximum-number) |
+| [0435-non-overlapping-intervals](https://github.com/Prapitesh/leetcode/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/Prapitesh/leetcode/tree/master/0455-assign-cookies) |
 | [0524-longest-word-in-dictionary-through-deleting](https://github.com/Prapitesh/leetcode/tree/master/0524-longest-word-in-dictionary-through-deleting) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/Prapitesh/leetcode/tree/master/0532-k-diff-pairs-in-an-array) |
@@ -324,6 +327,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0045-jump-game-ii](https://github.com/Prapitesh/leetcode/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/Prapitesh/leetcode/tree/master/0055-jump-game) |
 | [0134-gas-station](https://github.com/Prapitesh/leetcode/tree/master/0134-gas-station) |
+| [0435-non-overlapping-intervals](https://github.com/Prapitesh/leetcode/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/Prapitesh/leetcode/tree/master/0455-assign-cookies) |
 | [0680-valid-palindrome-ii](https://github.com/Prapitesh/leetcode/tree/master/0680-valid-palindrome-ii) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/Prapitesh/leetcode/tree/master/2410-maximum-matching-of-players-with-trainers) |
