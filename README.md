@@ -67,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0974-subarray-sums-divisible-by-k](https://github.com/Prapitesh/leetcode/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0994-rotting-oranges](https://github.com/Prapitesh/leetcode/tree/master/0994-rotting-oranges) |
 | [1004-max-consecutive-ones-iii](https://github.com/Prapitesh/leetcode/tree/master/1004-max-consecutive-ones-iii) |
+| [1005-maximize-sum-of-array-after-k-negations](https://github.com/Prapitesh/leetcode/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Prapitesh/leetcode/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/Prapitesh/leetcode/tree/master/1160-find-words-that-can-be-formed-by-characters) |
 | [1380-lucky-numbers-in-a-matrix](https://github.com/Prapitesh/leetcode/tree/master/1380-lucky-numbers-in-a-matrix) |
@@ -312,6 +313,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0455-assign-cookies](https://github.com/Prapitesh/leetcode/tree/master/0455-assign-cookies) |
 | [0524-longest-word-in-dictionary-through-deleting](https://github.com/Prapitesh/leetcode/tree/master/0524-longest-word-in-dictionary-through-deleting) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/Prapitesh/leetcode/tree/master/0532-k-diff-pairs-in-an-array) |
+| [1005-maximize-sum-of-array-after-k-negations](https://github.com/Prapitesh/leetcode/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/Prapitesh/leetcode/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
 | [1913-maximum-product-difference-between-two-pairs](https://github.com/Prapitesh/leetcode/tree/master/1913-maximum-product-difference-between-two-pairs) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/Prapitesh/leetcode/tree/master/2410-maximum-matching-of-players-with-trainers) |
@@ -335,6 +337,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0435-non-overlapping-intervals](https://github.com/Prapitesh/leetcode/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/Prapitesh/leetcode/tree/master/0455-assign-cookies) |
 | [0680-valid-palindrome-ii](https://github.com/Prapitesh/leetcode/tree/master/0680-valid-palindrome-ii) |
+| [1005-maximize-sum-of-array-after-k-negations](https://github.com/Prapitesh/leetcode/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/Prapitesh/leetcode/tree/master/2410-maximum-matching-of-players-with-trainers) |
 | [3745-maximize-expression-of-three-elements](https://github.com/Prapitesh/leetcode/tree/master/3745-maximize-expression-of-three-elements) |
 ## Longest Common Subsequence
