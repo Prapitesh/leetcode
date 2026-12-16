@@ -89,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1929-concatenation-of-array](https://github.com/Prapitesh/leetcode/tree/master/1929-concatenation-of-array) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/Prapitesh/leetcode/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [2085-count-common-words-with-one-occurrence](https://github.com/Prapitesh/leetcode/tree/master/2085-count-common-words-with-one-occurrence) |
+| [2395-find-subarrays-with-equal-sum](https://github.com/Prapitesh/leetcode/tree/master/2395-find-subarrays-with-equal-sum) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/Prapitesh/leetcode/tree/master/2410-maximum-matching-of-players-with-trainers) |
 | [2760-longest-even-odd-subarray-with-threshold](https://github.com/Prapitesh/leetcode/tree/master/2760-longest-even-odd-subarray-with-threshold) |
 | [3745-maximize-expression-of-three-elements](https://github.com/Prapitesh/leetcode/tree/master/3745-maximize-expression-of-three-elements) |
@@ -140,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1189-maximum-number-of-balloons](https://github.com/Prapitesh/leetcode/tree/master/1189-maximum-number-of-balloons) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/Prapitesh/leetcode/tree/master/1394-find-lucky-integer-in-an-array) |
 | [2085-count-common-words-with-one-occurrence](https://github.com/Prapitesh/leetcode/tree/master/2085-count-common-words-with-one-occurrence) |
+| [2395-find-subarrays-with-equal-sum](https://github.com/Prapitesh/leetcode/tree/master/2395-find-subarrays-with-equal-sum) |
 | [3442-maximum-difference-between-even-and-odd-frequency-i](https://github.com/Prapitesh/leetcode/tree/master/3442-maximum-difference-between-even-and-odd-frequency-i) |
 ## String
 |  |
