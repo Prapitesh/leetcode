@@ -1,0 +1,16 @@
+class Solution {
+    public int firstUniqChar(String s) {
+        HashMap<Character,Integer> h=new HashMap<>();
+        for(char c:s.toCharArray()){
+            h.put(c,h.getOrDefault(c,0)+1);
+        }
+        int a=-1;
+        for(int i=0;i<s.length();i++){
+            if(h.get(s.charAt(i))==1){
+                a=i;
+                break;
+            }
+        }
+    return a;
+    }
+}
