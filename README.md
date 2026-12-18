@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0090-subsets-ii](https://github.com/Prapitesh/leetcode/tree/master/0090-subsets-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Prapitesh/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0134-gas-station](https://github.com/Prapitesh/leetcode/tree/master/0134-gas-station) |
+| [0136-single-number](https://github.com/Prapitesh/leetcode/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/Prapitesh/leetcode/tree/master/0137-single-number-ii) |
 | [0139-word-break](https://github.com/Prapitesh/leetcode/tree/master/0139-word-break) |
 | [0152-maximum-product-subarray](https://github.com/Prapitesh/leetcode/tree/master/0152-maximum-product-subarray) |
@@ -266,6 +267,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0078-subsets](https://github.com/Prapitesh/leetcode/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/Prapitesh/leetcode/tree/master/0090-subsets-ii) |
+| [0136-single-number](https://github.com/Prapitesh/leetcode/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/Prapitesh/leetcode/tree/master/0137-single-number-ii) |
 | [0268-missing-number](https://github.com/Prapitesh/leetcode/tree/master/0268-missing-number) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/Prapitesh/leetcode/tree/master/0405-convert-a-number-to-hexadecimal) |
