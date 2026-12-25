@@ -1,7 +1,15 @@
 class Solution {
     public int findComplement(int num) {
-        int m = Integer.highestOneBit(num) * 2 - 1;
-        int r = num ^ m;
-        return r;
+        StringBuilder sb=new StringBuilder();
+        String s=Integer.toBinaryString(num);
+        for(int i=0;i<s.length();i++){
+            if(s.charAt(i)=='0'){
+                sb.append('1');
+            }
+            else{
+                sb.append('0');
+            }
+        }
+        return Integer.parseInt(sb.toString(),2);
     }
 }
