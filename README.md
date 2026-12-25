@@ -289,6 +289,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0137-single-number-ii](https://github.com/Prapitesh/leetcode/tree/master/0137-single-number-ii) |
 | [0268-missing-number](https://github.com/Prapitesh/leetcode/tree/master/0268-missing-number) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/Prapitesh/leetcode/tree/master/0405-convert-a-number-to-hexadecimal) |
+| [0461-hamming-distance](https://github.com/Prapitesh/leetcode/tree/master/0461-hamming-distance) |
 | [2032-two-out-of-three](https://github.com/Prapitesh/leetcode/tree/master/2032-two-out-of-three) |
 ## Binary Search
 |  |
