@@ -23,18 +23,18 @@ class Solution {
         q.add(root);
         while(!q.isEmpty()){
             int c=q.size();
-            List<Integer> le=new ArrayList<>();
+            List<Integer> l1=new ArrayList<>();
             for(int i=0;i<c;i++){
-                TreeNode n=q.poll();
-                le.add(n.val);
-            if(n.left!=null){
-                q.add(n.left);
+                TreeNode d=q.poll();
+                 l1.add(d.val);
+            if(d.left!=null){
+                q.add(d.left);
             }
-            if(n.right!=null){
-                q.add(n.right);
+            if(d.right!=null){
+                q.add(d.right);
             }
         }
-        l.add(le);
+         l.add(l1);
         }
     return l;
     }
