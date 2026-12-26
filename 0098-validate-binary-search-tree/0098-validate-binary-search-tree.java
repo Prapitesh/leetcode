@@ -15,15 +15,21 @@
  */
 class Solution {
     public boolean isValidBST(TreeNode root) {
-        return dfs(root,Long.MIN_VALUE,Long.MAX_VALUE);
+        ArrayList<Integer> a=new ArrayList<>();
+        hep(root,a);
+        for(int i=1;i<a.size();i++){
+            if(a.get(i)<=a.get(i-1)){
+                return false;
+            }
+        }
+    return true;
     }
-    boolean dfs(TreeNode root,long m,long n){
+    void hep(TreeNode root,ArrayList<Integer> a){
         if(root==null){
-            return true;
+            return;
         }
-        if(root.val<=m||root.val>=n){
-            return false;
-        }
-        return dfs(root.left,m,root.val)&&dfs(root.right,root.val,n);
+        hep(root.left,a);
+        a.add(root.val);
+        hep(root.right,a);
     }
 }
