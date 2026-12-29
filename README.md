@@ -167,6 +167,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/Prapitesh/leetcode/tree/master/0005-longest-palindromic-substring) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Prapitesh/leetcode/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0020-valid-parentheses](https://github.com/Prapitesh/leetcode/tree/master/0020-valid-parentheses) |
+| [0071-simplify-path](https://github.com/Prapitesh/leetcode/tree/master/0071-simplify-path) |
 | [0072-edit-distance](https://github.com/Prapitesh/leetcode/tree/master/0072-edit-distance) |
 | [0125-valid-palindrome](https://github.com/Prapitesh/leetcode/tree/master/0125-valid-palindrome) |
 | [0139-word-break](https://github.com/Prapitesh/leetcode/tree/master/0139-word-break) |
@@ -251,6 +252,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Prapitesh/leetcode/tree/master/0020-valid-parentheses) |
+| [0071-simplify-path](https://github.com/Prapitesh/leetcode/tree/master/0071-simplify-path) |
 | [0735-asteroid-collision](https://github.com/Prapitesh/leetcode/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/Prapitesh/leetcode/tree/master/0739-daily-temperatures) |
 | [0844-backspace-string-compare](https://github.com/Prapitesh/leetcode/tree/master/0844-backspace-string-compare) |
