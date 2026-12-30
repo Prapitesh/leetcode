@@ -89,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1470-shuffle-the-array](https://github.com/Prapitesh/leetcode/tree/master/1470-shuffle-the-array) |
 | [1480-running-sum-of-1d-array](https://github.com/Prapitesh/leetcode/tree/master/1480-running-sum-of-1d-array) |
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/Prapitesh/leetcode/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
+| [1550-three-consecutive-odds](https://github.com/Prapitesh/leetcode/tree/master/1550-three-consecutive-odds) |
 | [1567-maximum-length-of-subarray-with-positive-product](https://github.com/Prapitesh/leetcode/tree/master/1567-maximum-length-of-subarray-with-positive-product) |
 | [1800-maximum-ascending-subarray-sum](https://github.com/Prapitesh/leetcode/tree/master/1800-maximum-ascending-subarray-sum) |
 | [1848-minimum-distance-to-the-target-element](https://github.com/Prapitesh/leetcode/tree/master/1848-minimum-distance-to-the-target-element) |
